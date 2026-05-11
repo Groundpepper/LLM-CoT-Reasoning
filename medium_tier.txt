@@ -1,0 +1,55 @@
+[FIRST_NAME] [LAST_NAME]
+Denver, CO | [email]@gmail.com 
+
+
+EXPERIENCE
+--------------------------------------------------------------------------------
+Software Engineer
+Rocky Mountain Software Solutions, Denver, CO
+March 2022 - Present (2 years)
+
+- Develop and maintain features for the company's enterprise resource planning
+  (ERP) web application using React and Node.js
+- Write backend API endpoints and integrate with PostgreSQL database
+- Participate in code reviews and contribute to team coding standards
+- Collaborate with product managers to understand requirements and deliver
+  features on schedule
+- Assist with troubleshooting production issues and implementing bug fixes
+- Help onboard new team members and document development processes
+
+Software Engineer
+DataFlow Systems, Boulder, CO
+June 2020 - February 2022 (1 year 9 months)
+
+- Worked on data pipeline applications using Python and Apache Airflow
+- Built internal dashboards for monitoring system performance
+- Wrote unit tests and participated in QA testing cycles
+- Contributed to migration of legacy services to cloud infrastructure
+- Attended daily standups and sprint planning meetings
+
+EDUCATION
+--------------------------------------------------------------------------------
+Bachelor of Science in Computer Science
+University of Colorado Denver, Denver, CO
+Graduated: May 2020
+GPA: 3.4/4.0
+
+TECHNICAL SKILLS
+--------------------------------------------------------------------------------
+Languages: Python, JavaScript, TypeScript, Java, SQL
+Frameworks: React, Node.js, Express, Django
+Databases: PostgreSQL, MySQL, MongoDB
+Tools: Git, Docker, AWS (EC2, S3), Jira, Jenkins
+Concepts: REST APIs, Agile/Scrum, CI/CD, Unit Testing
+
+PROJECTS
+--------------------------------------------------------------------------------
+Personal Finance Tracker | React, Node.js, PostgreSQL
+- Built a web application for tracking personal expenses and budgets
+- Implemented user authentication and data visualization charts
+- Deployed on AWS using EC2 and RDS
+
+ADDITIONAL
+--------------------------------------------------------------------------------
+- Member, Denver Tech Meetup Group
+- Completed AWS Cloud Practitioner certification (2023)
